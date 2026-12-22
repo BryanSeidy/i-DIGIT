@@ -3,10 +3,11 @@
 import { useState } from 'react'
 import Link from 'next/link'
 
-const whatsapp = 'https://wa.me/237659754675?text=Bonjour%20i-DIGIT%2C%20je%20souhaite%20pr%C3%A9senter%20un%20projet%20de%20solution%20technologique.'
+const whatsapp = 'https://wa.me/237659993077?text=Bonjour%20i-DIGIT%2C%20je%20souhaite%20pr%C3%A9senter%20un%20projet%20de%20solution%20technologique.'
 
 const links = [
   { href: '/#accueil', label: 'Accueil' },
+  { href: '/offres/', label: 'Nos packs' },
   { href: '/#solutions', label: 'Solutions' },
   { href: '/#methode', label: 'Notre méthode' },
   { href: '/#apropos', label: 'À propos' },
