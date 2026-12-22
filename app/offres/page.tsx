@@ -26,6 +26,8 @@ const offers = [
     number: '01',
     category: 'VISIBILITÉ & PRÉSENCE EN LIGNE',
     title: 'Pack Présence Digitale',
+    price: '49 000 FCFA',
+    priceLabel: 'Forfait ponctuel · mise en place',
     audience: 'Indépendants, commerces, TPE et petites structures',
     attention: 'Vos clients vous recherchent en ligne. Les informations qu’ils trouvent leur donnent-elles envie de vous contacter ?',
     problem: 'Des coordonnées différentes, des pages incomplètes ou des services mal présentés peuvent rendre votre activité difficile à comprendre.',
@@ -36,9 +38,10 @@ const offers = [
       'Optimisation d’une page Facebook existante ou accompagnement à sa mise en place',
       'Configuration ou optimisation du profil WhatsApp Business',
       'Présentation structurée de vos services et coordonnées',
-      'Jusqu’à 4 modèles de visuels réutilisables et textes de présentation',
+      'Catalogue WhatsApp simple jusqu’à 8 services ou produits fournis',
+      'Jusqu’à 4 modèles de visuels réutilisables et textes courts de présentation',
     ],
-    excludes: 'La gestion quotidienne des pages, les publications récurrentes, les réponses aux clients, les séances photo et le budget publicitaire ne sont pas inclus.',
+    excludes: 'La gestion quotidienne des pages, les publications récurrentes, les réponses aux clients, les séances photo, le logo, l’identité visuelle complète et le budget publicitaire ne sont pas inclus.',
     format: 'Prestation ponctuelle de mise en place',
     cta: 'Demander le Pack Présence Digitale',
     message: 'Pack Présence Digitale',
@@ -47,6 +50,8 @@ const offers = [
     number: '02',
     category: 'SITE INTERNET & CRÉDIBILITÉ',
     title: 'Pack Site Web Professionnel',
+    price: '109 000 FCFA',
+    priceLabel: 'Forfait par projet · jusqu’à 5 pages',
     audience: 'PME, cabinets, associations, prestataires et entreprises',
     attention: 'Une page sur les réseaux sociaux ne suffit pas toujours à expliquer tout ce que votre entreprise sait faire.',
     problem: 'Vos offres, vos réalisations et vos informations sont parfois dispersées entre plusieurs publications et conversations.',
@@ -58,7 +63,8 @@ const offers = [
       'Intégration des textes et visuels fournis et validés par le client',
       'Formulaire de demande et accès WhatsApp',
       'Référencement technique de base : titres, descriptions, structure et sitemap',
-      'Jusqu’à 2 cycles de retours avant validation finale',
+      'Jusqu’à 2 cycles de retours consolidés avant validation finale',
+      'Séance de prise en main de 45 minutes',
     ],
     excludes: 'Nom de domaine, hébergement, services tiers payants, rédaction complète, photos professionnelles, boutique en ligne, paiement, espace membre et fonctionnalités métier sont chiffrés séparément.',
     format: 'Projet ponctuel, périmètre validé avant démarrage',
@@ -68,7 +74,9 @@ const offers = [
   {
     number: '03',
     category: 'INFORMATIQUE & CONTINUITÉ',
-    title: 'Pack Maintenance Informatique',
+    title: 'Pack Bilan & Maintenance Préventive',
+    price: '35 000 FCFA',
+    priceLabel: 'Intervention ponctuelle · jusqu’à 5 postes',
     audience: 'Petites entreprises, bureaux, commerces et associations',
     attention: 'Vos ordinateurs sont-ils prêts à accompagner votre activité lors de la reprise ?',
     problem: 'Des postes lents, des mises à jour oubliées ou des sauvegardes non vérifiées compliquent le travail quotidien.',
@@ -78,10 +86,10 @@ const offers = [
       'Inventaire et contrôle initial jusqu’à 5 postes de travail',
       'Vérification de l’état logiciel, des mises à jour et de l’espace disponible',
       'Contrôle de base des paramètres de sécurité et de la situation des sauvegardes',
-      'Optimisations logicielles simples après accord du client',
-      'Rapport synthétique avec anomalies constatées et recommandations prioritaires',
+      'Réglages logiciels simples après accord, dans le périmètre convenu',
+      'Une session de contrôle initiale et un rapport synthétique avec recommandations prioritaires',
     ],
-    excludes: 'Pièces, réparations matérielles, licences, récupération de données, intervention urgente, nettoyage physique, déplacement et support récurrent ne sont pas inclus. Ces besoins font l’objet d’un devis distinct.',
+    excludes: 'Pièces, réparations matérielles, licences, récupération de données, intervention urgente, nettoyage physique, déplacement sur site et support récurrent ne sont pas inclus. Ces besoins font l’objet d’un devis distinct.',
     format: 'Diagnostic et maintenance préventive ponctuels, à distance lorsque cela est adapté',
     cta: 'Demander le Pack Maintenance',
     message: 'Pack Maintenance Informatique',
@@ -136,6 +144,7 @@ export default function OffersPage() {
                   <span className="offer-category">{offer.category}</span>
                 </div>
                 <h3>{offer.title}</h3>
+                <div className="offer-price"><strong>{offer.price}</strong><span>{offer.priceLabel}</span></div>
                 <p className="offer-audience">{offer.audience}</p>
                 <div className="offer-copy-block">
                   <span>ATTENTION</span><p>{offer.attention}</p>
@@ -156,7 +165,7 @@ export default function OffersPage() {
                 <div className="offer-excludes"><b>Hors périmètre :</b> {offer.excludes}</div>
                 <div className="offer-card-bottom">
                   <span>{offer.format}</span>
-                  <p>Tarif communiqué après cadrage du besoin.</p>
+                  <p className="offer-price-note">Tarif du périmètre décrit. Les options et coûts externes sont chiffrés séparément.</p>
                   <a className="button button-primary" href={contactFor(offer.message)}>{offer.cta} <Icon name="arrow" size={16}/></a>
                 </div>
               </article>
