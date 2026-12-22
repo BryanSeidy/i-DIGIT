@@ -16,7 +16,7 @@ Autres expertises :
 - Réseaux, connectivité et domotique.
 - Développement logiciel et automatisation.
 
-Les offres publiées ne contiennent pas encore de prix publics : le tarif est communiqué après qualification et validation du périmètre. Les domaines, hébergements, licences, matériels, déplacements, budgets publicitaires et interventions partenaires sont explicitement exclus lorsqu'ils ne sont pas chiffrés dans le devis.
+La branche de proposition affiche une grille de lancement indicative : 49 000 FCFA pour le Pack Présence Digitale, 109 000 FCFA pour le Pack Site Web Professionnel et 35 000 FCFA pour le Pack Bilan & Maintenance Préventive. Ces tarifs sont des propositions de positionnement et doivent être confirmés par le calcul des temps, coûts directs, déplacements éventuels et marges avant fusion dans la branche de production. Les domaines, hébergements, licences, matériels, déplacements, budgets publicitaires et interventions partenaires sont explicitement exclus lorsqu'ils ne sont pas chiffrés dans le devis.
 
 ## Pages
 - `/` : présentation, offres de lancement et autres solutions techniques.
