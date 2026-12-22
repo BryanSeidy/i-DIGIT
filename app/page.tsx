@@ -4,7 +4,7 @@ import { Icon } from '../components/icon'
 const whatsappBase = 'https://wa.me/237659993077?text='
 const wa = (message: string) => whatsappBase + encodeURIComponent(message)
 
-const projectMessage = 'Bonjour i-DIGIT, je souhaite étudier un projet de solution technologique.\nDomaine : [énergie / sécurité / réseau / autre]\nVille ou quartier : [à préciser]\nMon besoin : [décrire brièvement].'
+const projectMessage = 'Bonjour i-DIGIT, je souhaite échanger sur vos packs de services ou une autre solution technologique.\nEntreprise / activité : \nVille : \nMon besoin : '
 
 const solutions = [
   {
@@ -65,7 +65,7 @@ export default function HomePage() {
             <p className="hero-description">En cette fin d’année, faites le point sur vos outils et préparez la reprise de janvier. i-DIGIT vous propose des offres cadrées pour présenter votre activité, mieux organiser vos outils numériques et entretenir votre parc informatique.</p>
             <div className="hero-actions">
               <Link className="button button-primary" href="/offres/">Découvrir nos packs <Icon name="arrow" size={18}/></Link>
-              <a className="button button-secondary" href={wa('Bonjour i-DIGIT, je souhaite échanger avec vous au sujet d’un projet de sécurité, d’énergie ou de réseau.')} target="_blank" rel="noreferrer"><span className="whatsapp-mark">◉</span> Parler sur WhatsApp</a>
+              <a className="button button-secondary" href={wa('Bonjour i-DIGIT, je souhaite échanger sur vos offres de présence digitale, site web ou maintenance informatique.')} target="_blank" rel="noreferrer"><span className="whatsapp-mark">◉</span> Parler sur WhatsApp</a>
             </div>
             <div className="hero-promises">
               <div><Icon name="check" size={21}/><span>Des offres cadrées<br/><strong>avant tout engagement</strong></span></div>
@@ -153,7 +153,7 @@ export default function HomePage() {
             ))}
           </div>
           <p style={{maxWidth:820, margin:'30px auto 0', textAlign:'center', color:'#687C8D', fontSize:13, lineHeight:1.8}}>
-            En complément : assistance et maintenance informatique, digitalisation, développement logiciel et automatisation des processus.
+            Autres expertises : énergie solaire, vidéosurveillance, réseaux, domotique, développement logiciel et automatisation.
           </p>
         </div>
       </section>
