@@ -64,6 +64,7 @@ const offers = [
       'Formulaire de demande et accès WhatsApp',
       'Référencement technique de base : titres, descriptions, structure et sitemap',
       'Jusqu’à 2 cycles de retours consolidés avant validation finale',
+      'Mise en ligne après fourniture des accès et choix de l’environnement d’hébergement',
       'Séance de prise en main de 45 minutes',
     ],
     excludes: 'Nom de domaine, hébergement, services tiers payants, rédaction complète, photos professionnelles, boutique en ligne, paiement, espace membre et fonctionnalités métier sont chiffrés séparément.',
@@ -92,7 +93,7 @@ const offers = [
     excludes: 'Pièces, réparations matérielles, licences, récupération de données, intervention urgente, nettoyage physique, déplacement sur site et support récurrent ne sont pas inclus. Ces besoins font l’objet d’un devis distinct.',
     format: 'Diagnostic et maintenance préventive ponctuels, à distance lorsque cela est adapté',
     cta: 'Demander le Pack Maintenance',
-    message: 'Pack Maintenance Informatique',
+    message: 'Pack Bilan et Maintenance Préventive',
   },
 ]
 
