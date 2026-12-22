@@ -116,9 +116,9 @@ export default function HomePage() {
             <p>Des prestations définies pour les entrepreneurs, commerces, PME et organisations qui souhaitent améliorer leur présence en ligne et mieux suivre leurs outils.</p>
           </div>
           <div className="home-offers-grid">
-            <article><span>01 · VISIBILITÉ</span><h3>Pack Présence Digitale</h3><p>Des informations cohérentes sur vos principaux points de contact en ligne, avec des visuels et textes de présentation réutilisables.</p><small>Pour indépendants, commerces et petites structures.</small></article>
-            <article><span>02 · CRÉDIBILITÉ</span><h3>Pack Site Web Professionnel</h3><p>Un site vitrine structuré pour présenter vos services, vos réalisations et faciliter les demandes de contact.</p><small>Pour PME, cabinets, associations et prestataires.</small></article>
-            <article><span>03 · CONTINUITÉ</span><h3>Pack Maintenance Informatique</h3><p>Un contrôle préventif de vos postes et une synthèse des points à traiter pour mieux préparer votre reprise.</p><small>Pour bureaux, commerces et petites équipes.</small></article>
+            <article><span>01 · VISIBILITÉ</span><h3>Pack Présence Digitale</h3><strong className="home-offer-price">49 000 FCFA</strong><p>Des informations cohérentes sur vos principaux points de contact en ligne, avec des visuels et textes de présentation réutilisables.</p><small>Pour indépendants, commerces et petites structures.</small></article>
+            <article><span>02 · CRÉDIBILITÉ</span><h3>Pack Site Web Professionnel</h3><strong className="home-offer-price">109 000 FCFA</strong><p>Un site vitrine structuré pour présenter vos services, vos réalisations et faciliter les demandes de contact.</p><small>Pour PME, cabinets, associations et prestataires.</small></article>
+            <article><span>03 · CONTINUITÉ</span><h3>Pack Bilan & Maintenance Préventive</h3><strong className="home-offer-price">35 000 FCFA</strong><p>Un contrôle initial de cinq postes au maximum et un rapport des points à traiter.</p><small>Pour bureaux, commerces et petites équipes.</small></article>
           </div>
           <div className="home-offers-action"><Link href="/offres/" className="button button-primary">Comparer les packs <Icon name="arrow" size={17}/></Link></div>
         </div>
