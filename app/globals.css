@@ -22,3 +22,74 @@
 @media(max-width:390px){.service-visual{height:180px}}
 
 @media(prefers-reduced-motion:reduce){.mobile-menu-panel,.mobile-menu-toggle span{animation:none;transition:none}}
+
+
+/* Launch offers — December 2026 / January 2027 */
+.offers-hero{position:relative;overflow:hidden;background:linear-gradient(118deg,#F7FBFE,#EAF5FC 58%,#F3F8FC)}
+.offers-hero:after{content:"";position:absolute;right:-180px;top:-230px;width:560px;height:560px;border:1px solid rgba(0,151,213,.15);border-radius:50%;box-shadow:0 0 0 55px rgba(0,151,213,.035),0 0 0 110px rgba(0,151,213,.025);pointer-events:none}
+.offers-hero-layout{position:relative;z-index:1;min-height:475px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:55px;padding:66px 0}
+.offers-season{display:inline-flex;align-items:center;gap:9px;margin-bottom:25px;padding:8px 12px;border:1px solid #D8EAF4;border-radius:999px;background:rgba(255,255,255,.8);color:#2D6B91;font-size:9px;font-weight:850;letter-spacing:.12em}
+.offers-season span{width:7px;height:7px;border-radius:50%;background:#00A6E2;box-shadow:0 0 0 4px rgba(0,166,226,.12)}
+.offers-hero h1{max-width:680px;margin:14px 0 17px;color:var(--deep);font-size:clamp(39px,4.7vw,59px);line-height:1.06;letter-spacing:-.052em}
+.offers-hero h1 span,.offers-method-layout h2 span{color:#078FCB}
+.offers-hero-lead{max-width:640px;color:#526C80;font-size:16px;line-height:1.75}
+.offers-hero-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:25px}
+.offers-hero-note{margin:16px 0 0;color:#7A8D9B;font-size:10px;line-height:1.6}
+.offers-hero-panel{padding:27px;background:rgba(255,255,255,.88);border:1px solid #DCEAF2;border-radius:19px;box-shadow:0 24px 58px rgba(24,65,94,.09)}
+.offers-panel-top{display:flex;align-items:center;gap:9px;padding-bottom:20px;border-bottom:1px solid #E7EFF4;color:#8598A7;font-size:9px;font-weight:850;letter-spacing:.14em}
+.offers-panel-top span{width:7px;height:7px;border-radius:50%;background:#10B981}
+.offers-panel-line{display:flex;align-items:center;gap:15px;padding:19px 0;border-bottom:1px solid #EDF2F6}
+.offers-panel-line>span{display:grid;place-items:center;width:35px;height:35px;border-radius:10px;background:#EAF7FC;color:#078FCB;font-size:10px;font-weight:850}
+.offers-panel-line b,.offers-panel-line small{display:block}
+.offers-panel-line b{color:#243B50;font-size:13px}
+.offers-panel-line small{margin-top:5px;color:#7D8D9A;font-size:10px}
+.offers-panel-foot{padding-top:19px;color:#1688B8;font-size:10px;font-weight:800;letter-spacing:.08em}
+.offers-season-band{background:#F8FAFC;border-top:1px solid #E7EEF3;border-bottom:1px solid #E7EEF3}
+.offers-season-inner{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;padding:35px 0}
+.offers-season-inner h2{margin:9px 0 0;color:#1B3044;font-size:23px;line-height:1.25;letter-spacing:-.025em}
+.offers-season-inner p{margin:0;color:#687C8D;font-size:12px;line-height:1.8}
+.offers-section{padding-top:85px;padding-bottom:95px}
+.offers-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;align-items:stretch}
+.offer-card{display:flex;flex-direction:column;min-width:0;padding:23px 21px 21px;border:1px solid #E0E9F0;border-radius:17px;background:#fff;box-shadow:0 11px 32px rgba(23,58,83,.045)}
+.offer-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:19px}
+.offer-number{display:grid;place-items:center;width:34px;height:32px;border-radius:9px;background:#E9F7FC;color:#058FCB;font-size:10px;font-weight:850}
+.offer-category{color:#8A9AA7;font-size:8px;line-height:1.4;font-weight:850;letter-spacing:.1em;text-align:right}
+.offer-card h3{margin:0 0 7px;color:#1D3449;font-size:20px;line-height:1.2;letter-spacing:-.03em}
+.offer-audience{min-height:34px;margin:0 0 16px;color:#82919E;font-size:10px;line-height:1.6}
+.offer-copy-block{margin:0 0 12px}
+.offer-copy-block>span{display:block;margin-bottom:5px;color:#0A8DC5;font-size:8px;font-weight:900;letter-spacing:.13em}
+.offer-copy-block p{margin:0;color:#5D7182;font-size:10px;line-height:1.7}
+.offer-solution{padding:12px;border-radius:10px;background:#F0F8FC;border:1px solid #E1F0F7}
+.offer-solution p{color:#31566E;font-weight:600}
+.offer-includes{margin-top:13px}
+.offer-includes h4{margin:0 0 11px;color:#2A4053;font-size:11px}
+.offer-includes ul{display:grid;gap:9px;margin:0;padding:0;list-style:none}
+.offer-includes li{display:flex;align-items:flex-start;gap:8px;color:#586E80;font-size:10px;line-height:1.55}
+.offer-includes li svg{flex:none;margin-top:1px;color:#079ACF}
+.offer-excludes{margin-top:17px;padding-top:13px;border-top:1px solid #ECF1F5;color:#82909D;font-size:9px;line-height:1.65}
+.offer-excludes b{color:#607587}
+.offer-card-bottom{margin-top:auto;padding-top:19px}
+.offer-card-bottom>span{display:block;color:#647D8F;font-size:9px;font-weight:750}
+.offer-card-bottom>p{margin:7px 0 13px;color:#078FCB;font-size:10px;font-weight:800}
+.offer-card-bottom .button{width:100%;min-height:43px;padding:0 12px;font-size:10px}
+.offers-method-section{padding:80px 0;background:#F5F9FC;border-top:1px solid #E6EEF4}
+.offers-method-layout{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.offers-method-layout h2{margin:14px 0 12px;color:var(--deep);font-size:clamp(30px,3.7vw,42px);line-height:1.12;letter-spacing:-.045em}
+.offers-method-layout>div:first-child p{max-width:550px;color:#687C8D;font-size:13px;line-height:1.8}
+.offers-method-steps{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.offers-method-steps>div{padding:17px;background:#fff;border:1px solid #E1EAF1;border-radius:12px}
+.offers-method-steps b,.offers-method-steps span{display:block}
+.offers-method-steps b{margin-bottom:7px;color:#263F54;font-size:11px}
+.offers-method-steps span{color:#758797;font-size:10px;line-height:1.65}
+.offers-final-cta{margin:0}
+.home-offers-section{padding-top:82px;padding-bottom:86px;background:#F8FBFD;border-top:1px solid #E9F0F5;border-bottom:1px solid #E9F0F5}
+.home-offers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.home-offers-grid article{padding:23px;background:#fff;border:1px solid #E2EAF0;border-radius:15px;box-shadow:0 8px 24px rgba(28,60,83,.035)}
+.home-offers-grid article>span{color:#078FCB;font-size:9px;font-weight:850;letter-spacing:.12em}
+.home-offers-grid h3{margin:13px 0 9px;color:#243B50;font-size:17px;letter-spacing:-.02em}
+.home-offers-grid p{min-height:65px;margin:0 0 13px;color:#64798A;font-size:11px;line-height:1.75}
+.home-offers-grid small{color:#8A99A5;font-size:9px;line-height:1.5}
+.home-offers-action{display:flex;justify-content:center;margin-top:29px}
+@media(max-width:1000px){.offers-hero-layout{gap:28px}.offers-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.offer-card:last-child{grid-column:1/-1}.offers-method-layout{gap:35px}}
+@media(max-width:760px){.offers-hero-layout{grid-template-columns:1fr;gap:30px;padding:47px 0}.offers-hero h1{font-size:clamp(38px,10vw,52px)}.offers-hero-panel{padding:21px}.offers-season-inner{grid-template-columns:1fr;gap:14px;padding:27px 0}.offers-section{padding:65px 0}.offers-grid{grid-template-columns:1fr;gap:13px}.offer-card:last-child{grid-column:auto}.offer-card{padding:21px}.offer-audience{min-height:0}.offers-method-section{padding:62px 0}.offers-method-layout{grid-template-columns:1fr;gap:23px}.home-offers-section{padding:65px 0}.home-offers-grid{grid-template-columns:1fr}.home-offers-grid p{min-height:0}}
+@media(max-width:430px){.offers-hero-actions{flex-direction:column}.offers-hero-actions .button{width:100%}.offers-method-steps{grid-template-columns:1fr}}
