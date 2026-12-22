@@ -23,7 +23,7 @@ export default function PrivacyPage() {
         <h2>Mesure d'audience et cookies</h2>
         <p>Aucun outil publicitaire ou de mesure d'audience n'est volontairement intégré dans cette version initiale. Des services techniques de l'hébergeur peuvent toutefois traiter des données de connexion nécessaires à la sécurité et au fonctionnement du site.</p>
         <h2>Contact</h2>
-        <p>Pour toute question relative à la confidentialité, contactez-nous à <a href="mailto:seidychris4@gmail.com">seidychris4@gmail.com</a>.</p>
+        <p>Pour toute question relative à la confidentialité, contactez-nous à <a href="mailto:idigit.dev.1@gmail.com">idigit.dev.1@gmail.com</a>.</p>
         <p className="legal-note">Cette page constitue une information initiale pour la version vitrine du site. Elle devra être complétée après vérification des pratiques d'hébergement, des journaux techniques et des éventuels services tiers réellement activés.</p>
         <Link href="/" className="text-link">Retour à l'accueil</Link>
       </div>
