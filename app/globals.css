@@ -98,3 +98,5 @@
 .offer-price strong{color:#087EAF;font-size:22px;line-height:1.1;letter-spacing:-.04em}
 .offer-price span{color:#758999;font-size:9px;font-weight:700}
 .offer-price-note{margin:7px 0 13px!important;color:#078FCB!important;font-size:10px!important;font-weight:800!important;line-height:1.5!important}
+
+.home-offer-price{display:block;margin:0 0 10px;color:#078FCB;font-size:18px;font-weight:850;letter-spacing:-.035em}
