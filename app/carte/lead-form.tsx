@@ -26,7 +26,7 @@ export function LeadForm() {
       'Contact préféré : ' + contact,
       'J’accepte que ces informations soient utilisées pour donner suite à ma demande de contact.'
     ].filter(Boolean).join('\n')
-    window.location.href = 'https://wa.me/237659754675?text=' + encodeURIComponent(message)
+    window.location.href = 'https://wa.me/237659993077?text=' + encodeURIComponent(message)
   }
 
   return (
