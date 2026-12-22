@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Icon } from '../components/icon'
 
-const whatsappBase = 'https://wa.me/237659754675?text='
+const whatsappBase = 'https://wa.me/237659993077?text='
 const wa = (message: string) => whatsappBase + encodeURIComponent(message)
 
 const projectMessage = 'Bonjour i-DIGIT, je souhaite étudier un projet de solution technologique.\nDomaine : [énergie / sécurité / réseau / autre]\nVille ou quartier : [à préciser]\nMon besoin : [décrire brièvement].'
@@ -59,18 +59,18 @@ export default function HomePage() {
         <div className="container hero-layout">
           <div className="hero-copy">
             <div className="eyebrow"><span className="eyebrow-dot" /> Akwa, Douala · Cameroun</div>
-            <p className="hero-kicker">Intégration de solutions technologiques</p>
-            <h1>Des solutions fiables pour <span>vos espaces et vos activités.</span></h1>
-            <p className="hero-lead">Énergie de secours, sécurité électronique, réseaux et systèmes connectés.</p>
-            <p className="hero-description">i-DIGIT vous aide à définir la solution adaptée à votre besoin, à identifier les équipements appropriés et à coordonner sa mise en œuvre avec des intervenants techniques spécialisés.</p>
+            <p className="hero-kicker">Solutions numériques & intégration technologique</p>
+            <h1>Préparez votre activité pour <span>une année mieux organisée.</span></h1>
+            <p className="hero-lead">Présence digitale, sites web professionnels et maintenance informatique pour les petites structures.</p>
+            <p className="hero-description">En cette fin d’année, faites le point sur vos outils et préparez la reprise de janvier. i-DIGIT vous propose des offres cadrées pour présenter votre activité, mieux organiser vos outils numériques et entretenir votre parc informatique.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href={wa(projectMessage)} target="_blank" rel="noreferrer">Décrire mon besoin <Icon name="arrow" size={18}/></a>
+              <Link className="button button-primary" href="/offres/">Découvrir nos packs <Icon name="arrow" size={18}/></Link>
               <a className="button button-secondary" href={wa('Bonjour i-DIGIT, je souhaite échanger avec vous au sujet d’un projet de sécurité, d’énergie ou de réseau.')} target="_blank" rel="noreferrer"><span className="whatsapp-mark">◉</span> Parler sur WhatsApp</a>
             </div>
             <div className="hero-promises">
-              <div><Icon name="check" size={21}/><span>Un besoin analysé<br/><strong>avant de proposer</strong></span></div>
-              <div><Icon name="network" size={21}/><span>Interventions<br/><strong>selon votre projet</strong></span></div>
-              <div><Icon name="shield" size={21}/><span>Un projet cadré<br/><strong>et suivi</strong></span></div>
+              <div><Icon name="check" size={21}/><span>Des offres cadrées<br/><strong>avant tout engagement</strong></span></div>
+              <div><Icon name="network" size={21}/><span>Des réponses<br/><strong>adaptées à votre activité</strong></span></div>
+              <div><Icon name="shield" size={21}/><span>Un périmètre clair<br/><strong>et un suivi défini</strong></span></div>
             </div>
           </div>
           <div className="hero-art-wrap" aria-label="Illustration du pilotage de solutions technologiques">
@@ -80,40 +80,56 @@ export default function HomePage() {
               <div className="art-window-bar"><i/><i/><i/><span>i-DIGIT / intégration</span></div>
               <div className="art-content">
                 <div className="art-side">
-                  <div className="art-mini-title">Solutions coordonnées</div>
+                  <div className="art-mini-title">Vos outils au quotidien</div>
                   <div className="art-flow"><span/><b/><span/></div>
                   <div className="art-flow short"><span/><b/><span/></div>
-                  <div className="art-chip"><Icon name="shield" size={18}/> Étude · fourniture · suivi</div>
+                  <div className="art-chip"><Icon name="shield" size={18}/> Conseil · mise en place · suivi</div>
                 </div>
                 <div className="art-dashboard">
-                  <div className="art-chart-title">Votre projet, étape par étape</div>
+                  <div className="art-chart-title">Votre activité, mieux organisée</div>
                   <div className="chart-bars"><i/><i/><i/><i/><i/><i/><i/></div>
                   <div className="chart-line"><span/><span/><span/><span/></div>
                   <div className="art-status"><span/> Coordination du projet</div>
                 </div>
               </div>
             </div>
-            <div className="floating-card floating-ai"><span className="floating-icon"><Icon name="spark" size={23}/></span><span><b>Énergie & autonomie</b><small>Des équipements adaptés</small></span></div>
-            <div className="floating-card floating-network"><span className="floating-icon"><Icon name="camera" size={23}/></span><span><b>Sécurité & connectivité</b><small>Des installations mieux maîtrisées</small></span></div>
-            <div className="hero-art-caption"><span/> Une réponse adaptée à chaque besoin.</div>
+            <div className="floating-card floating-ai"><span className="floating-icon"><Icon name="spark" size={23}/></span><span><b>Présence digitale</b><small>Une image plus cohérente</small></span></div>
+            <div className="floating-card floating-network"><span className="floating-icon"><Icon name="camera" size={23}/></span><span><b>Maintenance IT</b><small>Des postes mieux suivis</small></span></div>
+            <div className="hero-art-caption"><span/> Des offres adaptées à chaque priorité.</div>
           </div>
         </div>
       </section>
 
       <section className="trust-strip" aria-label="Nos domaines d’intervention">
         <div className="container trust-inner">
-          <span><b>01</b> Énergie & continuité</span>
-          <span><b>02</b> Sécurité & contrôle d’accès</span>
-          <span><b>03</b> Réseaux & systèmes connectés</span>
+          <span><b>01</b> Présence digitale</span>
+          <span><b>02</b> Sites web professionnels</span>
+          <span><b>03</b> Maintenance informatique</span>
+        </div>
+      </section>
+
+      <section className="section home-offers-section" id="packs">
+        <div className="container">
+          <div className="section-heading">
+            <span className="section-eyebrow">OFFRES DE LANCEMENT · CAP SUR 2027</span>
+            <h2>Trois priorités pour <span>mieux démarrer l’année.</span></h2>
+            <p>Des prestations définies pour les entrepreneurs, commerces, PME et organisations qui souhaitent améliorer leur présence en ligne et mieux suivre leurs outils.</p>
+          </div>
+          <div className="home-offers-grid">
+            <article><span>01 · VISIBILITÉ</span><h3>Pack Présence Digitale</h3><p>Des informations cohérentes sur vos principaux points de contact en ligne, avec des visuels et textes de présentation réutilisables.</p><small>Pour indépendants, commerces et petites structures.</small></article>
+            <article><span>02 · CRÉDIBILITÉ</span><h3>Pack Site Web Professionnel</h3><p>Un site vitrine structuré pour présenter vos services, vos réalisations et faciliter les demandes de contact.</p><small>Pour PME, cabinets, associations et prestataires.</small></article>
+            <article><span>03 · CONTINUITÉ</span><h3>Pack Maintenance Informatique</h3><p>Un contrôle préventif de vos postes et une synthèse des points à traiter pour mieux préparer votre reprise.</p><small>Pour bureaux, commerces et petites équipes.</small></article>
+          </div>
+          <div className="home-offers-action"><Link href="/offres/" className="button button-primary">Comparer les packs <Icon name="arrow" size={17}/></Link></div>
         </div>
       </section>
 
       <section className="section services-section" id="solutions">
         <div className="container">
           <div className="section-heading">
-            <span className="section-eyebrow">NOS SOLUTIONS</span>
+            <span className="section-eyebrow">AUTRES SOLUTIONS TECHNIQUES</span>
             <h2>Des installations pensées autour de <span>vos besoins réels.</span></h2>
-            <p>Pour les particuliers, commerces, PME, bureaux et résidences. Nous partons de votre usage, de vos contraintes et du résultat attendu.</p>
+            <p>Énergie de secours, sécurité électronique, réseaux, domotique et systèmes connectés. Nous partons de vos usages, de vos contraintes et du résultat attendu.</p>
           </div>
           <div className="services-grid">
             {solutions.map((solution) => (
@@ -178,8 +194,8 @@ export default function HomePage() {
         <div className="container cta-inner">
           <div>
             <span className="section-eyebrow">PARLONS DE VOTRE PROJET</span>
-            <h2>Un besoin en énergie, sécurité ou réseau ?</h2>
-            <p>Décrivez simplement votre situation. Nous étudierons avec vous la prochaine étape pertinente.</p>
+            <h2>Un besoin numérique ou un projet technique ?</h2>
+            <p>Présentez votre priorité. Nous vous orienterons vers le pack adapté ou vers une étude sur mesure.</p>
           </div>
           <a className="button button-white" href={wa(projectMessage)} target="_blank" rel="noreferrer">Présenter mon projet <Icon name="arrow" size={18}/></a>
         </div>
@@ -189,7 +205,7 @@ export default function HomePage() {
         <div className="container contact-band-inner">
           <div><Icon name="pin" size={22}/><span><b>Base</b><small>Akwa, Douala — Cameroun</small></span></div>
           <div><Icon name="globe" size={22}/><span><b>Zone d’intervention</b><small>Partout au Cameroun, selon la prestation</small></span></div>
-          <div><Icon name="phone" size={22}/><span><b>WhatsApp & téléphone</b><small>+237 659 754 675</small></span></div>
+          <div><Icon name="phone" size={22}/><span><b>WhatsApp & téléphone</b><small>+237 659 993 077</small></span></div>
         </div>
       </section>
     </>
