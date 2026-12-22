@@ -20,11 +20,11 @@ export default function CartePage() {
         </div>
         <div className="digital-card-actions">
           <a className="button button-primary" href="/chris-seidy.vcf" download><Icon name="download" size={18}/> Enregistrer le contact</a>
-          <a className="button button-outline" href="https://wa.me/237659754675" target="_blank" rel="noreferrer">WhatsApp <Icon name="arrow" size={17}/></a>
+          <a className="button button-outline" href="https://wa.me/237659993077" target="_blank" rel="noreferrer">WhatsApp <Icon name="arrow" size={17}/></a>
         </div>
         <div className="digital-card-details">
-          <a href="tel:+237659754675"><Icon name="phone"/> <span>+237 659 754 675</span></a>
-          <a href="mailto:seidychris4@gmail.com"><Icon name="mail"/> <span>seidychris4@gmail.com</span></a>
+          <a href="tel:+237659993077"><Icon name="phone"/> <span>+237 659 993 077</span></a>
+          <a href="mailto:idigit.dev.1@gmail.com"><Icon name="mail"/> <span>idigit.dev.1@gmail.com</span></a>
           <a href="https://idigit.pages.dev" target="_blank" rel="noreferrer"><Icon name="globe"/> <span>idigit.pages.dev</span></a>
           <div><Icon name="pin"/> <span>Akwa, Douala — Cameroun</span></div>
         </div>
